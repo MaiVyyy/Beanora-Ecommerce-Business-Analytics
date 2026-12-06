@@ -27,7 +27,7 @@ Beanora ghi nhận **434,5 tỷ đồng doanh thu** và **79,8 tỷ đồng lợ
 | 1 | **Bán chạy không đồng nghĩa với sinh lời** | Chín mặt hàng doanh số lớn nhất chỉ lãi 13–18%; chỉ bột bơ vừa bán tốt vừa lãi 54%. Cứ 100 đồng doanh thu, tinh bột cho 45 đồng lợi nhuận gộp, ngũ cốc chỉ 16 đồng | Dùng hàng bán chạy làm "mồi", gắn mặt hàng lãi cao vào cùng đơn thay vì giảm giá |
 | 2 | **Doanh thu dồn vào ít mặt hàng** | Hai mặt hàng chiếm 21,5%; 11 mặt hàng đầu chiếm 58,8%; 30 mặt hàng cuối chỉ 20% | Phân vai danh mục theo ba tầng, rà soát nhóm đuôi dài trước khi loại bỏ |
 | 3 | **Một số cặp mặt hàng có mức đồng mua rất cao, gợi mở cơ hội xây dựng bộ sản phẩm** | Cặp bột ngũ cốc dinh dưỡng + bột hạt sen mix có trong 41,5% số đơn; cacao có mặt ở hầu hết các cặp mạnh | Thiết kế bộ sản phẩm và gợi ý mua kèm từ 10–15 cặp mạnh nhất, rồi thử nghiệm |
-| 4 | **Ba phân khúc là ba cuộc chơi khác nhau** | Nhóm gia đình: 36% số khách nhưng 71,11% doanh thu, gấp 4 lần doanh thu mỗi khách của nhóm sức khỏe – sắc đẹp; 72,5% khách nhóm sức khỏe – sắc đẹp chỉ mua một lần (nhóm gia đình: 40,3%) | Giữ chặt nhóm gia đình, kéo nhóm sắc đẹp quay lại, nâng giá trị đơn của nhóm nấu ăn chuyên nghiệp |
+| 4 | **Hành vi mua hàng và mức đóng góp doanh thu khác biệt giữa các phân khúc** | Nhóm gia đình: 36% số khách nhưng 71,11% doanh thu, gấp 4 lần doanh thu mỗi khách của nhóm sức khỏe – sắc đẹp; 72,5% khách nhóm sức khỏe – sắc đẹp chỉ mua một lần (nhóm gia đình: 40,3%) | Ưu tiên giữ chân nhóm gia đình, cải thiện tỷ lệ mua lại của nhóm sức khỏe – sắc đẹp và phát triển các sản phẩm, gói hàng phù hợp với nhu cầu của nhóm nấu ăn chuyên nghiệp |
 | 5 | **Nhu cầu lệch pha theo mùa giữa các phân khúc** | Tổng lợi nhuận gộp của các tháng 1 gấp 2,7 lần các tháng 4 (cộng ba năm); hai phân khúc lớn đạt đỉnh ở những tháng khác nhau | Lập lịch tồn kho, ngân sách và thông điệp theo quý và theo nhóm khách |
 
 <a id="boi-canh"></a>
@@ -78,7 +78,7 @@ Doanh thu và lợi nhuận được tính ở mức dòng sản phẩm; mọi c
 
 <a id="phat-hien"></a>
 ## 🕵️ 4. Năm phát hiện cốt lõi
-
+![Tổng quan hàng hóa](images/dashboard2_product_overview.png)
 ### 4.1 Bán chạy không đồng nghĩa với sinh lời
 
 | Nhóm hàng | Doanh thu | Tỷ suất lợi nhuận gộp | Lợi nhuận gộp |
@@ -120,7 +120,7 @@ flowchart LR
 **Suy luận và đề xuất thử nghiệm:** ưu tiên sẵn hàng, chất lượng và hiển thị cho nhóm đầu bảng, vì nếu thị hiếu hoặc giá cạnh tranh thay đổi ở vài mã này, tổng doanh thu sẽ bị ảnh hưởng ngay. Với nhóm đuôi dài, cần xét doanh thu, lợi nhuận, vòng quay tồn kho, rủi ro hết hạn và vai trò chiến lược trước khi giữ, gộp vào bộ sản phẩm hay ngừng bán; doanh thu thấp tự nó chưa đủ làm lý do loại bỏ.
 
 ### 4.3 Một số cặp mặt hàng có mức đồng mua rất cao, gợi mở cơ hội xây dựng bộ sản phẩm
-
+![Phân tích giỏ hàng](images/dashboard3_market_basket.png)
 > Tỷ lệ đồng mua đo độ phổ biến của một cặp trong toàn bộ đơn hàng. Chỉ số này chưa đủ để kết luận hai mặt hàng có quan hệ kết hợp mạnh; điều đó cần kiểm tra thêm bằng độ tin cậy và độ nâng của luật kết hợp.
 
 - **Bộ ba lõi:** ngũ cốc – đậu hạt (128,7 nghìn đơn), đậu hạt – củ quả (127,5 nghìn), ngũ cốc – củ quả (112,1 nghìn): gợi ý một "bữa dinh dưỡng" được ghép từ tinh bột lành mạnh, đạm thực vật và chất xơ.
@@ -131,8 +131,8 @@ flowchart LR
 
 **Suy luận và đề xuất thử nghiệm:** các cặp mạnh nhất đều gồm mặt hàng lãi mỏng, nên giá trị lớn nhất của dữ liệu giỏ hàng là chỉ ra **chỗ gắn thêm tinh bột nghệ và bột bơ**. Tập trung vào 10–15 cặp mạnh nhất để thiết kế bộ sản phẩm và gợi ý mua kèm, và kiểm chứng bằng độ tin cậy, độ nâng của luật kết hợp cùng thử nghiệm có đối chứng, vì việc hai mặt hàng cùng xuất hiện không chứng minh gợi ý sẽ làm tăng doanh số.
 
-### 4.4 Ba phân khúc là ba cuộc chơi khác nhau
-
+### 4.4 Hành vi mua hàng và mức đóng góp doanh thu khác biệt giữa các phân khúc
+![Phân tích khách hàng](images/dashboard4_customer.png)
 | | **A – Sức khỏe và sắc đẹp** | **B – Gia đình** | **C – Nấu ăn và sáng tạo** |
 |---|---|---|---|
 | Tỷ trọng số khách | 44,3% (41.383) | 36,0% (33.623) | 19,7% |
@@ -146,16 +146,16 @@ flowchart LR
 | Biên nhóm hàng chủ lực | Nguyên liệu làm đẹp: **14%** | Củ quả: 16% | Trái cây: ~30,5% |
 
 - **Toàn bộ khách:** khoảng **60%** khách (56.428 trên 93,4 nghìn) chỉ mua một lần, tức khoảng 40% đã mua từ hai lần trở lên. Xét doanh thu mỗi khách, mất một khách nhóm B tương đương mất bốn khách nhóm A. Các tỷ lệ này suy ra từ phân phối số lần mua của khách; khách mới vào cuối giai đoạn có thể chưa đủ thời gian mua lại nên tỷ lệ mua một lần có thể bị đẩy cao.
-- **Nhóm A không phải khách "rẻ":** họ chi nhiều nhất cho collagen, nhưng nhóm nguyên liệu làm đẹp chỉ có biên gộp 14%. *Suy luận:* quảng cáo riêng cho nhóm này có thể khó có lãi nếu chi phí quảng cáo cao; cần dữ liệu chi phí để kết luận, và nên thử gắn với mặt hàng biên cao.
-- **Nhóm B không chỉ mua lương thực:** thị trường đồ ăn dặm (cà chua, bí đỏ, củ dền, khoai tây) khoảng 42,9 tỷ, và các bà mẹ chi gần 15 tỷ cho chính mình (collagen, mầm đậu nành). Một số khách chi hàng chục triệu (*suy luận:* có thể là khách mua để bán lại).
-- **Nhóm C:** bột bơ là nguyên liệu đặc trưng; matcha chỉ đạt 0,48 tỷ nên là cơ hội chưa khai thác.
+- **Nhóm A: Sức khỏe và sắc đẹp:** họ chi nhiều nhất cho collagen, nhưng nhóm nguyên liệu làm đẹp chỉ có biên gộp 14%. *Suy luận:* quảng cáo riêng cho nhóm này có thể khó có lãi nếu chi phí quảng cáo cao; cần dữ liệu chi phí để kết luận, và nên thử gắn với mặt hàng biên cao.
+- **Nhóm B: Gia đình:** thị trường đồ ăn dặm (cà chua, bí đỏ, củ dền, khoai tây) khoảng 42,9 tỷ, và các bà mẹ chi gần 15 tỷ cho chính mình (collagen, mầm đậu nành). Một số khách chi hàng chục triệu (*suy luận:* có thể là khách mua để bán lại).
+- **Nhóm C: Nấu ăn và sáng tạo:** bột bơ là nguyên liệu đặc trưng; matcha chỉ đạt 0,48 tỷ nên là cơ hội chưa khai thác.
 - **Phân bố chi tiêu:** nhóm C tập trung ở 0,5–1 triệu; nhóm A ở 1–1,5 triệu và gần như không vượt 4,5 triệu; nhóm B ở 2–4 triệu và kéo dài tới 44–53 triệu. *Đề xuất thử nghiệm:* chia hạng thành viên theo mức chi, ví dụ Đồng (dưới 1 triệu), Vàng (1–5 triệu), Kim cương (trên 10 triệu), kèm chăm sóc riêng cho khách trên 20 triệu.
-- **Kịch bản minh họa về giữ chân:** nếu 10% trong 30.008 khách nhóm A chỉ mua một lần quay lại thêm một đơn trị giá trung bình 1,5 triệu, doanh thu tăng khoảng 4,5 tỷ đồng mà không tốn chi phí thu hút khách mới.
+- **Kịch bản giữ chân khách hàng:** nếu 10% trong 30.008 khách nhóm A chỉ mua một lần quay lại thêm một đơn trị giá trung bình 1,5 triệu, doanh thu tăng khoảng 4,5 tỷ đồng mà không tốn chi phí thu hút khách mới.
 
 **Suy luận và đề xuất thử nghiệm:** nhóm B cần giữ chân và độ tin cậy dịch vụ; nhóm A cần thử nghiệm hướng dẫn sau mua và ưu đãi lần mua thứ hai; nhóm C cần gói lớn và bộ sản phẩm chuyên dụng. Khoảng cách trung bình 68,3 ngày giữa hai lần mua gợi ý thử nhắc mua lại sớm hơn, ví dụ quanh ngày thứ 45.
 
 ### 4.5 Nhu cầu lệch pha theo mùa
-
+![Phân tích mùa vụ](images/dashboard5_seasonality.png)
 | Giai đoạn | Dấu hiệu | Ý nghĩa |
 |---|---|---|
 | **Tháng 12 – tháng 2** | Trong cả giai đoạn 2022–2024, tổng lợi nhuận gộp của các tháng 1 là 10,6 tỷ, các tháng 12 là 9,7 tỷ và các tháng 2 là 8,2 tỷ; ba nhóm tháng này cộng 28,5 tỷ, khoảng 36% tổng lợi nhuận gộp của cả giai đoạn | Mùa cao điểm, nhóm B dẫn dắt |
@@ -179,11 +179,6 @@ flowchart LR
 | 3 | **Phân tích giỏ hàng** | Khách mua chung những gì? | Bản đồ nhiệt đồng mua theo nhóm hàng, bảng cặp mặt hàng kèm tỷ lệ đồng mua | Có bộ ba lõi và cặp bán rất mạnh; cacao là hương vị mở đường |
 | 4 | **Phân tích khách hàng** | Ai đáng giữ, ai đang rời đi? | Số lần mua, mức chi, giá trị đơn, tần suất, chi tiêu theo nhóm và mặt hàng, tỷ trọng, nhịp khách theo tháng | Nhóm gia đình là trụ cột; nhóm sắc đẹp phần lớn chỉ mua một lần |
 | 5 | **Phân tích mùa vụ** | Khi nào tăng tốc, khi nào chuẩn bị cho nhu cầu thấp? | Theo tháng, tuần, ngày, giờ, ngày lễ; so sánh nhóm hàng và phân khúc | Nhu cầu lệch pha giữa các phân khúc |
-
-![Tổng quan hàng hóa](images/dashboard2_product_overview.png)
-![Phân tích giỏ hàng](images/dashboard3_market_basket.png)
-![Phân tích khách hàng](images/dashboard4_customer.png)
-![Phân tích mùa vụ](images/dashboard5_seasonality.png)
 
 <a id="khuyen-nghi"></a>
 ## 📈 6. Khuyến nghị ưu tiên
@@ -224,12 +219,3 @@ flowchart LR
 - Phân khúc khách hàng, phân tích mua lặp lại, thiết kế hạng thành viên từ phân bố chi tiêu.
 - Phân tích mùa vụ theo nhiều chiều và xây lịch kinh doanh.
 - Chuyển phát hiện thành khuyến nghị có thứ tự ưu tiên, nêu rõ giả định và hạn chế.
-
-## 📁 Cấu trúc repo
-
-```text
-.
-├── README.md
-├── tableau/    # workbook .twbx hoặc các tệp hỗ trợ (nếu được phép chia sẻ)
-└── images/     # ảnh chụp 5 bảng điều khiển
-```
